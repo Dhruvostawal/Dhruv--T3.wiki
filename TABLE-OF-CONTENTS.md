@@ -1,0 +1,6 @@
+|-S1.NO|STUDENT NAMES|STUDENT USN|ADRESS|HOBBIES|PHOTO|
+|------|-------------|-----------|------|-------|-----| 
+|1|DHRUV|01FE21BCS215|BHAVANI NAGAR ,HUBLI|NOTHING|![ROBOT](https://media.istockphoto.com/photos/ai-robot-thinking-picture-id1029035836?b=1&k=20&m=1029035836&s=170667a&w=0&h=QlRcVI9lRB2Mqz4BdGjFtHAlONeHacCBbZGrcr49a-c=)
+|2|DEVARAJ|01FE21BCI044|VEEREBHADRESHWAR NAGAR,RAMDURG|PLAYING CRICKET|![ROBO MAN](https://cdn.pixabay.com/photo/2014/04/03/11/55/robot-312566__340.png)
+|3|PRERANA|01FE21BEC292|BASAVA NAGAR ,VIJAYPUR| PLAYING BADMITTION|![ROBO WOMEN](https://cdn3.vectorstock.com/i/1000x1000/62/77/female-robot-vector-25536277.jpg)
+|4|NANDITA|01FE21BEI053|NAVANAGAR,HUBLI|PLAYING BADMITTION|![ROBO WOMEN](https://cdn3.vectorstock.com/i/1000x1000/62/77/female-robot-vector-25536277.jpg)
